@@ -4,7 +4,7 @@
 <p align="center">
 My name is <b>NINE</b> <br>
 📚 I study form the King Mongkut's University of Technology Thonburi (KMUTT) <br>
-💻 I am front-end developer and using HTML | CSS | JavaScript <br>
+💻 I am learning to be front-end developer and using HTML | CSS | JavaScript <br>
 🌱 never stop growing
 <p>
  
